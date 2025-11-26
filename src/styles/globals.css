@@ -1,0 +1,111 @@
+@import "tailwindcss";
+
+:root {
+  --color-saffron: #ff9933;
+  --color-gold: #ffd700;
+  --color-pink: #ffb6c1;
+  --color-cream: #fef5e7;
+  --color-light-saffron: #ffdbba;
+  --color-peacock-blue: #1e3a8a;
+  --color-peacock-green: #059669;
+}
+
+body {
+  @apply bg-[var(--color-cream)] text-gray-800;
+  font-family: 'Georgia', serif;
+}
+
+h1 {
+  font-family: 'Georgia', serif;
+}
+
+h2 {
+  font-family: 'Georgia', serif;
+}
+
+h3 {
+  font-family: 'Georgia', serif;
+}
+
+p {
+  font-family: 'Georgia', serif;
+}
+
+.gradient-overlay {
+  background: linear-gradient(135deg, rgba(255, 153, 51, 0.2) 0%, rgba(255, 215, 0, 0.3) 50%, rgba(255, 182, 193, 0.2) 100%);
+}
+
+.peacock-feather {
+  position: absolute;
+  opacity: 0.15;
+  pointer-events: none;
+  animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-20px) rotate(5deg);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInScale {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -1000px 0;
+  }
+  100% {
+    background-position: 1000px 0;
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.6s ease-out forwards;
+}
+
+.animate-fade-in-scale {
+  animation: fadeInScale 0.6s ease-out forwards;
+}
+
+.shimmer {
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.3) 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  background-size: 1000px 100%;
+  animation: shimmer 2s infinite;
+}
+
+/* Ensure buttons are readable */
+.btn-primary {
+  @apply bg-gradient-to-r from-[#ff9933] to-[#ff6600] text-white shadow-lg;
+}
+
+.btn-primary:hover {
+  @apply shadow-2xl transform scale-105;
+}
