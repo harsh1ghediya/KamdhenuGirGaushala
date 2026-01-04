@@ -12,7 +12,7 @@ export function About() {
         className="peacock-feather bottom-10 right-10 w-72 h-72"
       >
         <ImageWithFallback
-          src="https://images.unsplash.com/photo-1720108432247-d1c2c36cb9e4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxwZWFjb2NrJTIwZmVhdGhlciUyMEluZGlhfGVufDF8fHx8MTc2MzY1OTc5NXww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
+          src="pngwing.png"
           alt="Peacock feather"
           className="w-full h-full object-contain"
         />
@@ -37,7 +37,7 @@ export function About() {
               <ImageWithFallback
                 src="https://images.unsplash.com/photo-1713977299465-612984a3d662?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzYWNyZWQlMjBjb3clMjBJbmRpYSUyMHNwaXJpdHVhbHxlbnwxfHx8fDE3NjM2NTk3OTV8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
                 alt="Sacred cow"
-                className="w-full h-[500px] object-cover"
+                className="w-full h-80 object-cover"
               />
             </div>
             <motion.div 

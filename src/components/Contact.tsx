@@ -3,8 +3,11 @@ import { motion } from 'framer-motion';
 
 export function Contact() {
   return (
-    <section id="contact" className="py-20 bg-gradient-to-br from-[var(--color-light-saffron)] to-[var(--color-cream)]">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section
+      id="contact"
+      className="py-16 sm:py-20 overflow-x-hidden bg-gradient-to-br from-[var(--color-light-saffron)] to-[var(--color-cream)]"
+    >
+      <div className="p-4 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div 
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -23,14 +26,14 @@ export function Contact() {
           </p>
         </motion.div>
 
-        <div className="grid md:grid-cols-2 gap-12">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12">
           {/* Contact Form */}
           <motion.div 
             initial={{ opacity: 0, x: -50 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.8 }}
-            className="bg-white rounded-3xl p-8 shadow-xl"
+            className="bg-white rounded-3xl p-8 shadow-xl overflow-hidden"
           >
             <h3 className="text-2xl text-gray-800 mb-6">Send us a Message</h3>
             <form className="space-y-6">
@@ -92,13 +95,13 @@ export function Contact() {
           >
             <motion.div 
               whileHover={{ scale: 1.02 }}
-              className="bg-white rounded-3xl p-8 shadow-xl"
+              className="bg-white rounded-3xl p-8 shadow-xl overflow-hidden"
             >
               <h3 className="text-2xl text-gray-800 mb-6">Get in Touch</h3>
               <div className="space-y-6">
                 <motion.div 
                   whileHover={{ x: 10 }}
-                  className="flex items-start gap-4"
+                  className="flex items-start gap-4 overflow-hidden"
                 >
                   <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-blue-100 to-blue-200 flex items-center justify-center flex-shrink-0">
                     <MapPin className="w-6 h-6 text-[var(--color-saffron)]" />
@@ -115,7 +118,7 @@ export function Contact() {
 
                 <motion.div 
                   whileHover={{ x: 10 }}
-                  className="flex items-start gap-4"
+                  className="flex items-start gap-4 overflow-hidden"
                 >
                   <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-yellow-100 to-yellow-200 flex items-center justify-center flex-shrink-0">
                     <Phone className="w-6 h-6 text-yellow-700" />
@@ -131,14 +134,14 @@ export function Contact() {
 
                 <motion.div 
                   whileHover={{ x: 10 }}
-                  className="flex items-start gap-4"
+                  className="flex items-start gap-4 overflow-hidden"
                 >
                   <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-pink-100 to-pink-200 flex items-center justify-center flex-shrink-0">
                     <Mail className="w-6 h-6 text-pink-700" />
                   </div>
                   <div>
                     <h4 className="text-gray-800 mb-1">Email Us</h4>
-                    <p className="text-gray-600">
+                    <p className="text-gray-600 break-all">
                       info@kamdhenugirgaushala.com<br />
                       support@kamdhenugirgaushala.com
                     </p>
@@ -150,7 +153,7 @@ export function Contact() {
             {/* Hours */}
             <motion.div 
               whileHover={{ scale: 1.02 }}
-              className="bg-gradient-to-br from-white to-[var(--color-light-saffron)] rounded-3xl p-8 shadow-xl"
+              className="bg-gradient-to-br from-white to-[var(--color-light-saffron)] rounded-3xl p-8 shadow-xl overflow-hidden"
             >
               <h3 className="text-2xl text-gray-800 mb-6">Delivery Hours</h3>
               <div className="space-y-3">

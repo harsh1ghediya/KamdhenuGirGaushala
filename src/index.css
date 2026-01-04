@@ -1656,8 +1656,8 @@
 }
 
 :root {
-  --color-saffron: #f93;
-  --color-gold: gold;
+  --color-saffron: rgb(212, 106, 0);
+  --color-gold: rgb(168, 109, 0);
   --color-pink: #ffb6c1;
   --color-cream: #fef5e7;
   --color-light-saffron: #ffdbba;

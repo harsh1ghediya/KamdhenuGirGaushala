@@ -39,42 +39,6 @@ const products = [
     rating: 4.7,
     badge: 'Fresh Daily',
   },
-  {
-    name: 'Bilona Ghee',
-    image: 'https://images.unsplash.com/photo-1603596310730-360fede58035?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxnaGVlJTIwYnV0dGVyJTIwZ29sZGVufGVufDF8fHx8MTc2MzY2MDExOXww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral',
-    description: 'Premium ghee made using traditional bilona method',
-    price: '₹1,200',
-    size: '500ml',
-    rating: 5.0,
-    badge: 'Premium',
-  },
-  {
-    name: 'Buttermilk (Chaas)',
-    image: 'https://images.unsplash.com/photo-1569696074196-402ff5882e23?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxmcmVzaCUyMG1pbGslMjBib3R0bGV8ZW58MXx8fHwxNzYzNTc1NDA4fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral',
-    description: 'Refreshing traditional buttermilk with natural spices',
-    price: '₹40',
-    size: '500ml',
-    rating: 4.6,
-    badge: 'Summer Special',
-  },
-  {
-    name: 'Khoya/Mawa',
-    image: 'https://images.unsplash.com/photo-1581868164904-77b124b80242?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx5b2d1cnQlMjBjdXJkJTIwZGFpcnl8ZW58MXx8fHwxNzYzNjYwMTE5fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral',
-    description: 'Pure khoya for authentic Indian sweets and dishes',
-    price: '₹180',
-    size: '250g',
-    rating: 4.8,
-    badge: 'Festival Special',
-  },
-  {
-    name: 'Cream (Malai)',
-    image: 'https://images.unsplash.com/photo-1581868164904-77b124b80242?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx5b2d1cnQlMjBjdXJkJTIwZGFpcnl8ZW58MXx8fHwxNzYzNjYwMTE5fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral',
-    description: 'Rich and thick cream from fresh cow milk',
-    price: '₹95',
-    size: '200ml',
-    rating: 4.7,
-    badge: 'Pure & Fresh',
-  },
 ];
 
 export function Products() {
@@ -83,7 +47,7 @@ export function Products() {
       {/* Peacock Feather Decoration */}
       <motion.div 
         initial={{ opacity: 0, rotate: 0 }}
-        animate={{ opacity: 0.4, rotate: 45 }}
+        animate={{ opacity: 0.15, rotate: 45 }}
         transition={{ duration: 1.5 }}
         className="peacock-feather top-20 right-0 w-56 h-56"
       >
@@ -102,16 +66,16 @@ export function Products() {
           transition={{ duration: 0.6 }}
           className="text-center mb-16"
         >
-          <h2 className="text-4xl md:text-5xl bg-gradient-to-r from-[var(--color-saffron)] to-[var(--color-gold)] bg-clip-text text-transparent mb-4">
+          <h2 className="text-3xl sm:text-4xl md:text-5xl bg-gradient-to-r from-[var(--color-saffron)] to-[var(--color-gold)] bg-clip-text text-transparent mb-4">
             Our Premium Products
           </h2>
-          <p className="text-xl text-gray-600 max-w-2xl mx-auto">
+          <p className="text-base sm:text-lg md:text-xl text-black max-w-2xl mx-auto">
             Discover our range of pure, authentic dairy products made from the milk of our beloved sacred cows
           </p>
         </motion.div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
-          {products.map((product, index) => (
+        <div className="grid grid-cols-2 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
+        {products.map((product, index) => (
             <motion.div
               key={index}
               initial={{ opacity: 0, y: 50 }}
@@ -127,7 +91,7 @@ export function Products() {
                   initial={{ scale: 0 }}
                   animate={{ scale: 1 }}
                   transition={{ delay: 0.5 + index * 0.1 }}
-                  className="absolute top-4 right-4 z-10 bg-gradient-to-r from-[#ff6600] to-[#ff9933] text-white px-3 py-1 rounded-full text-xs shadow-lg"
+                  className="absolute top-4 right-4 z-10 bg-gradient-to-r from-[#ff6600] to-[#ff9933] text-white px-3 py-1 rounded-full text-xs sm:text-sm shadow-lg"
                 >
                   {product.badge}
                 </motion.div>
@@ -152,23 +116,25 @@ export function Products() {
                       className={i < Math.floor(product.rating) ? 'fill-[var(--color-gold)] text-[var(--color-gold)]' : 'text-gray-300'}
                     />
                   ))}
-                  <span className="text-sm text-gray-600 ml-1">({product.rating})</span>
+                  <span className="text-xs sm:text-sm text-gray-600 ml-1">({product.rating})</span>
                 </div>
 
-                <h3 className="text-xl text-gray-800 mb-2">{product.name}</h3>
-                <p className="text-gray-600 text-sm mb-4 line-clamp-2">{product.description}</p>
+                <h3 className="text-lg sm:text-xl text-gray-800 mb-2">{product.name}</h3>
+                <p className="text-xs sm:text-sm text-gray-600 mb-4 line-clamp-2">
+                  {product.description}
+                </p>
 
                 <div className="flex items-center justify-between mb-4">
                   <div>
-                    <span className="text-2xl text-[var(--color-saffron)]">{product.price}</span>
-                    <span className="text-sm text-gray-500 ml-2">/ {product.size}</span>
+                    <span className="text-xl sm:text-2xl text-[var(--color-saffron)]">{product.price}</span>
+                    <span className="text-xs sm:text-sm text-gray-500 ml-2">/ {product.size}</span>
                   </div>
                 </div>
 
                 <motion.button 
                   whileHover={{ scale: 1.05 }}
                   whileTap={{ scale: 0.95 }}
-                  className="w-full py-3 bg-gradient-to-r from-[#ff6600] to-[#ff9933] text-white rounded-full hover:shadow-xl transition-all flex items-center justify-center gap-2"
+                  className="w-full py-3 bg-gradient-to-r from-[#ff6600] to-[#ff9933] text-white rounded-full hover:shadow-xl transition-all flex items-center justify-center gap-2 text-sm sm:text-base"
                 >
                   <ShoppingCart size={18} />
                   Add to Cart
@@ -176,6 +142,17 @@ export function Products() {
               </div>
             </motion.div>
           ))}
+        </div>
+
+        {/* View All Button Section */}
+        <div style={{ margin: "10px" }} className="flex justify-center w-full">
+          <motion.button
+            whileHover={{ scale: 1.05 }}
+            whileTap={{ scale: 0.95 }}
+            className="p-2 mt-12 px-12 py-4 bg-gradient-to-r from-[#ff6600] to-[#ff9933] text-white rounded-full shadow-lg hover:shadow-xl transition-all font-medium text-sm sm:text-base"
+          >
+            View All Products
+          </motion.button>
         </div>
       </div>
     </section>
